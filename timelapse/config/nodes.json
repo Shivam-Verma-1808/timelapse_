@@ -1,0 +1,33 @@
+{
+  "default": {
+    "heartbeat_sec": 30
+  },
+  "devices": {
+    "a4:cf:12:89:b1:02": {
+      "id": "nodemcu_01",
+      "sensors": [
+        {
+          "id": "pms_1",
+          "type": "pms5003",
+          "pins": { "rx": "D2", "tx": "D1" },
+          "wake_sec": 30,
+          "interval_min": 5
+        }
+      ],
+      "actuators": [
+        {
+          "id": "light_1",
+          "type": "relay_active_low",
+          "pin": "D5",
+          "default_state": "OFF"
+        },
+        {
+          "id": "night_led_1",
+          "type": "pwm_led",
+          "pin": "D6",
+          "default_state": "OFF"
+        }
+      ]
+    }
+  }
+}

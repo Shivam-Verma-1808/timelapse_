@@ -1,0 +1,6 @@
+{
+  "camera_wake_grace_sec": 120,
+  "node_grace_sec": 90,
+  "sensor_grace_sec": 120,
+  "actuator_grace_sec": 120
+}

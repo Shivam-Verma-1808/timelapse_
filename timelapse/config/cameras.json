@@ -1,0 +1,41 @@
+{
+  "capture": {
+    "interval_min": 10,
+    "night_max_sleep_sec": 3600,
+    "tune_mode": true,
+    "tune_sleep_sec": 15
+  },
+  "default": {
+    "framesize": 10,
+    "quality": 12,
+    "aec": 1,
+    "aec2": 0,
+    "ae_level": 0,
+    "aec_value": 300,
+    "agc": 1,
+    "agc_gain": 0,
+    "gainceiling": 0,
+    "awb": 1,
+    "awb_gain": 1,
+    "wb_mode": 3,
+    "brightness": 0,
+    "contrast": 0,
+    "saturation": 0,
+    "bpc": 0,
+    "wpc": 1,
+    "raw_gma": 1,
+    "lenc": 1,
+    "vflip": 0,
+    "hmirror": 0
+  },
+  "devices": {
+    "aa:bb:cc:11:22:00": {
+      "id": "cam0",
+      "overrides": {}
+    },
+    "aa:bb:cc:11:22:01": {
+      "id": "cam1",
+      "overrides": {}
+    }
+  }
+}

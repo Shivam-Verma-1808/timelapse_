@@ -1,0 +1,16 @@
+{
+  "day_start_hour": 6,
+  "day_end_hour": 18,
+  "day_end_min": 30,
+  "lighting": {
+    "day_light": {
+      "actuator_id": "light_1",
+      "buffer_min": 2
+    },
+    "night_light": {
+      "actuator_id": "night_led_1",
+      "enabled": false,
+      "pwm_duty": 25
+    }
+  }
+}
