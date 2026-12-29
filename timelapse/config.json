@@ -1,0 +1,26 @@
+{
+  "cameras": {
+    "schedule": {
+      "interval_min": 10,
+      "day_start_hour": 6,
+      "day_end_hour": 18,
+      "day_end_min": 30,
+      "night_max_sleep_sec": 3600,
+      "wake_grace_sec": 120,
+      "tune_mode": true,
+      "tune_sleep_sec": 15
+    },
+    "default": {
+      "framesize": 10,
+      "quality": 12,
+      "aec": 1,
+      "awb": 1,
+      "vflip": 0,
+      "hmirror": 0
+    },
+    "overrides": {
+      "cam0": {},
+      "cam1": {}
+    }
+  }
+}
